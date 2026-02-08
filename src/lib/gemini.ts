@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const getApiKey = () => {
-  return process.env.NEXT_PUBLIC_GEMINI_API_KEY || "AIzaSyBqZbqjwUtItxJMFg2BZpJ0BuQ38DnQWXM";
+  return process.env.GEMINI_API_KEY || "AIzaSyBqZbqjwUtItxJMFg2BZpJ0BuQ38DnQWXM";
 };
 
 const PROMPT_TEMPLATE = `
